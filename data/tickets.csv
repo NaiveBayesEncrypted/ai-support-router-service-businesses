@@ -1,0 +1,6 @@
+id,subject,body,true_category
+T-100,Refund request,I was charged twice and need a refund,billing
+T-101,Login error,My password reset link fails and I cannot login,tech
+T-102,Need a quote,Can someone send pricing for the team plan,sales
+T-103,You won crypto,Free money guaranteed if you reply,spam
+

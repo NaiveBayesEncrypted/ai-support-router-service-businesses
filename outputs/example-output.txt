@@ -1,0 +1,6 @@
+ticket routing accuracy: 1.0
+suggestions:
+- T-100 -> billing / medium (0.81)
+- T-101 -> tech / medium (0.95)
+- T-102 -> sales / medium (0.95)
+- T-103 -> spam / medium (0.95)
